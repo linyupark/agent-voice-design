@@ -1,0 +1,47 @@
+# Environment and secrets
+.env
+.env.*
+!.env.example
+
+# Downloaded model artifacts (fetch with scripts/download-models.sh)
+/models/
+*.gguf
+*.gguf.src
+*.gguf.part
+
+# Python caches and build output
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+build/
+dist/
+*.egg-info/
+
+# Virtual environments
+.venv/
+venv/
+env/
+ENV/
+
+# Local audio output and logs
+*.wav
+*.mp3
+*.flac
+*.m4a
+*.log
+logs/
+
+# Jupyter and OS/editor files
+.ipynb_checkpoints/
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
